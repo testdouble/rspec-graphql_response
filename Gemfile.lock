@@ -19,13 +19,13 @@ GEM
       base64
       fiber-storage
       logger
-    io-console (0.9.4)
+    io-console (0.9.5)
     logger (1.7.0)
     method_source (1.1.0)
     optimist (3.2.1)
     patience_diff (1.2.0)
       optimist (~> 3.0)
-    pry (0.16.0)
+    pry (0.16.1)
       coderay (~> 1.1)
       method_source (~> 1.0)
       reline (>= 0.6.0)
